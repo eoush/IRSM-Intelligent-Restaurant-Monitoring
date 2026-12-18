@@ -1,0 +1,29 @@
+{
+  "model_name": "Restaurant Waiting Time Prediction",
+  "algorithm": "XGBoost Regressor",
+  "target": "actual_wait_time",
+  "target_unit": "minutes",
+  "features": [
+    "occupied_tables",
+    "waiting_tables",
+    "active_waiters",
+    "total_customers",
+    "customers_per_table",
+    "hour",
+    "day_type"
+  ],
+  "training_data": "synthetic",
+  "training_rows": 1500,
+  "evaluation": {
+    "MAE": 0.951,
+    "RMSE": 1.1954,
+    "R2": 0.8905
+  },
+  "status": "prototype_only_not_validated_on_real_restaurant_data",
+  "delay_threshold_minutes": 10,
+  "risk_bands": {
+    "Low": "0-5 minutes",
+    "Medium": ">5-10 minutes",
+    "High": ">10 minutes"
+  }
+}

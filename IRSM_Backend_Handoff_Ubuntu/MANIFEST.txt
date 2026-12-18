@@ -1,0 +1,16 @@
+README.md
+backend/.env.example
+backend/.gitignore
+backend/app/main.py
+backend/requirements.txt
+database/001_schema_draft.sql
+docs/API_CONTRACT.md
+docs/ARCHITECTURE.md
+docs/CV_FRONTEND_CONTRACT.md
+docs/DATABASE_DRAFT.md
+docs/ML_ANALYTICS_INTEGRATION.md
+docs/PROJECT_STATUS.md
+docs/TBD_AND_MOCK.md
+docs/TESTING_PLAN_AND_RESULTS.md
+docs/UBUNTU_SETUP.md
+reference/restaurant_ml_analytics_package_original.zip
